@@ -1,0 +1,53 @@
+# # Oddiy class
+#
+# class Mashina:
+#     def __init__(self, rang, model, tezlik= 50):
+#         self.rang = rang
+#         self.model = model
+#         self.tezlik = tezlik
+#
+# class Avtobus(Mashina):
+#     def __init__(self, rang, model, tezlik, orindiqlar_soni):
+#         super().__init__(rang, model, tezlik)
+#         self.orindiqlar_soni = orindiqlar_soni
+#
+# gentra = Mashina("Qora", "Gentra 1.6", 200)
+# damas = Mashina("Oq", "Damas 2", 300)
+# BMW = Mashina("Qora", "BMW M5", 60)
+#
+# isuzu = Avtobus("Oq","Isuzu", 500, 50)
+#
+# print(isuzu.rang)
+
+
+# Dataclass
+
+# from dataclasses import dataclass
+# 
+# 
+# @dataclass
+# class Mashina: # Main class (Ota class)
+#     rang: str = "Oq"
+#     model: str = "Damas"
+#     tezlik: float = 60
+# 
+# 
+# @dataclass
+# class Avtobus(Mashina): # Voris class
+#     o_soni: int = 100
+# 
+# 
+# gentra = Mashina("Oq", "Gentra 1.6", 300)
+# damas = Mashina("Qora", "Damas 0", 1000)
+# mers = Mashina("Oq", "S63", 200)
+# 
+# isuzu = Avtobus("Oq", "Izusu", 500, 50)
+# 
+# 
+# print(isuzu)
+
+
+
+
+
+
